@@ -1,1 +1,1 @@
-# COMPRAS
+# VENTAS
